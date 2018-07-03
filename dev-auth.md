@@ -34,3 +34,14 @@ module.exports = {
   }
 }
 ```
+
+### Properties
+
+- **key**: A short, unique and camelCase-formatted name for this module.
+- **title**: The full name of the module.
+- **useForm**: Whether a user/email + password form should be displayed. (Should be false for oauth2 based.)
+- **props**: An object of user editable properties. See [Module Properties](dev-props) for more info.
+
+### Events
+
+**init (opts)**
