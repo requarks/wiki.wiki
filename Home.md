@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+**Documentation for Wiki.js is available at https://docs.requarks.io/wiki/**
