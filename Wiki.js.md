@@ -1,0 +1,1 @@
+**Documentation for Wiki.js is available at https://docs.requarks.io/wiki/**
