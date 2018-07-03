@@ -3,6 +3,14 @@
 ## Base Class Example
 
 ```js
+/* global WIKI */
+
+// ------------------------------------
+// Example Auth Account
+// ------------------------------------
+
+const ExampleStrategy = require('example')
+
 module.exports = {
   key: 'example',
   title: 'Example Authentication',
